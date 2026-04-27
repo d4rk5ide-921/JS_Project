@@ -1,0 +1,229 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    /* font-style: Times New Roma; */
+}
+.navbar{
+    min-height: 55px;
+    width: 100%;
+    background-color: #213855;
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 7px;
+    padding-left: 100px;
+    padding-right: 100px;
+       padding-top: 3px;
+    padding-bottom: 3px;
+}
+.nav-para{
+    font-size: 20px;
+    color: aliceblue;
+    text-align: center;
+}
+.nav-inp{
+    height:40px;
+    width: 250px;
+    padding-left: 10px;
+    border-radius: 10px;
+    background-color: white;
+    font-size: large;
+    margin-right: 5px;
+    margin-top: 4px;
+}
+.nav-in{
+    margin-right: 20px;
+}
+.nav-btn{
+    height:40px;
+    min-width: 80px;
+    padding-left: 10px;
+    border-radius: 10px;
+    background-color: #213855;
+    font-size: 16px;
+    padding: 10px;
+    /* margin-bottom: 5px; */
+    border: 1px solid #198754;
+    color: #198754;
+}
+.nav-btn:hover{
+    background-color: #198754;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    color: white;
+}
+.nav-inp:focus{
+    border: 2px solid #1C467F;
+    outline-offset: 2px;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+hr{
+    border: 1px solid #768181;
+    background-color: #f3fbec;
+}
+.main-para{
+    margin-top:24px ;
+    margin-bottom: 24px;
+    margin-right: 60px;
+    margin-left: 60px;
+    text-align: center;
+}
+.main-p{
+    width: 80%; 
+}
+.btns{
+   min-height: 120px;
+   width: 80%;
+   border: 1px solid rgb(55, 54, 54);
+   border-radius: 5px;
+   box-sizing: border-box;
+
+   display: flex;              /* 🔥 missing */
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;       
+   gap: 5px;                   /* tight spacing */
+   margin: 0 auto;
+}
+
+.butn{
+    background-color: #DC3545;
+    color: white;
+    border: none;
+    padding: 10px 18px;   
+    text-align: center;
+    font-size: 16px;
+    border-radius: 6px;  
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.div-para{
+    font-size: 24px;
+}
+.div2{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.output{
+    width: 100%;
+    min-height: 40px;
+    border: 1px solid rgb(55, 54, 54);
+    border-radius: 5px;
+    text-align: center;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.clear-output{
+    height: 40px;
+    width :120px;
+    border: 1px solid rgb(55, 54, 54) ;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.clear-output:hover{
+    border: transparent;
+}
+.div3{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.output2{
+    width: 100%;
+    height: 40px;
+    border: 1px solid rgb(55, 54, 54);
+    border-radius: 5px;
+    text-align: center;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.clear-output1{
+    height: 40px;
+    width :120px;
+    border: 1px solid rgb(55, 54, 54) ;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.clear-output1:hover{
+    border: transparent;
+}
+.div-para1{
+    font-size: 24px;
+}
+footer{
+    height: 50px;
+    width: 100%;
+    background-color: #213855;
+    display: flex;
+    justify-content: center;
+}
+.idk{
+    color:nav-inp #f3fbec;
+}
+.last{
+    color: #51687A;
+}
+@media screen and (max-width: 848px) {
+    .nav-para{
+        font-size: 16px;
+    }
+    .nav-inp{
+        min-width: 100px;
+    }
+    .nav-btn{
+        min-width: 60px;
+    }
+}
+
+@media screen and (max-width: 771px) {
+    .nav-bar{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .nav-in{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .nav-btn{
+        margin-top: 10px;
+    }
+}
+@media  screen and (max-width: 1046px) {
+    .btns{
+        padding-top: 5px; 
+        padding-bottom: 5px;
+    }
+}
